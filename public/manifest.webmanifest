@@ -1,0 +1,26 @@
+{
+  "name": "Crate — Offline Music Player",
+  "short_name": "Crate",
+  "description": "Import playlists from other music apps and listen to saved audio offline without ads.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141615",
+  "theme_color": "#141615",
+  "categories": ["music", "entertainment", "utilities"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
