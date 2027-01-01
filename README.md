@@ -1,2 +1,3 @@
-# crate-offline-music
-Crate — import playlists from Spotify/Apple Music/YouTube and listen offline without ads. PWA with IndexedDB offline audio storage, GitHub Pages ready.
+# Crate — Offline Music Player
+
+Crate is an offline-first music player PWA. Full documentation is on its way.
